@@ -1,0 +1,3 @@
+Bước 1: Mở SSMS, tạo database mới tên là DeSo8_NguyenQuangAnh
+Bước 2: mở file CSDL.SQL ở database DeSo8_NguyenQuangAnh để tái tạo lại database
+Bước 3: Mở LibTrack.exe để tự động cấu hình và trải nghiệm ứng dụng
